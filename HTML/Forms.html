@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/action">
+    Username
+      <input type="text">
+      <input type="text" placeholder="Enter Name">           <!--placeholder attribute-->
+    <br>
+    Password
+      <input type="password">
+      <input type="password" placeholder="Enter Password">
+    <br>
+    Number
+      <input type="number">
+      <input type="number" placeholder="Enter Number">
+   <br>
+    Time  
+      <input type="time">
+      <input type="time" placeholder="Enter Time">
+    <br>
+    Color
+      <input type="color">
+      <input type="color" placeholder="Enter Color"> 
+      <br>
+    Date
+       <input type="date">
+       <input type="date" placeholder="Enter Date">  
+       <hr>
+    <br>
+    <br>
+       <label>                                         <!--label element-->
+        Enter Username:
+        <input type="text" placeholder="Enter Name">
+       </label>
+    <br>
+       <label>
+        Enter Password
+      <input type="password" placeholder="Enter Password">
+       </label>
+    <br>
+    <br>
+    <hr>
+       <label for="username">Enter your username</label>      <!--2nd method for using label element-->
+       <input type="text" id="username" placeholder="Enter your name">
+     <br>  
+       <label for="password">Enter your Password</label>
+       <input type="password" id="password" placeholder="Enter Password">
+     <br>
+     <br>
+     <hr>
+     <div>                                             <!--by using div tag-->
+         <label for="user">Enter your username</label> 
+         <input type="text" id="user" placeholder="Enter your name">
+     </div>  
+     <div>
+         <label for="pass">Enter your Password</label>
+         <input type="password" id="pass" placeholder="Enter Password">
+     </div>
+     <div>
+         <label for="date">Enter your Age</label>
+         <input type="number" id="date" placeholder="Enter your Age">
+     </div>
+     <hr>
+     <BR>
+        <button>Submit</button>          <!--BUTTON ELEMENT-->
+        <button>Hello</button>          <!--inside the form,button is work only for submit the information-->
+        <br>
+        <button type="submit">Type1 Submit</button>
+        <br>
+        <button type="button">Type2 Button</button>        <!--button type-->
+        <br>
+        <button type="reset">Type3 Reset</button>
+        <br>
+        <input type="button">
+        <input type="button" value="click me">
+        <input type="submit">
+        <input type="submit" value="click me2">
+         <div>
+         <label for="date">Enter your Age</label>
+         <input type="number" id="date" placeholder="Enter your Age" name="date">
+     </div>
+      </form>
+      <hr>
+     <button>Hello</button>             <!--outside the form it work as only button not perform any work until we specify certain work-->
+    <hr>
+    <hr>
+    <form action="https://www.youtube.com/results">   <!--search request on youtube-->
+     <input type="text" placeholder="search in youtube" name="search_query">
+     <button>Search</button>
+    </form>
+    <hr>
+    <form action="https://www.google.com/search">
+      <input type="text" placeholder="search in google" name="search_query">
+      <button>Search</button>
+    </form>
+    </body>
+</html>
